@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,signup_date,city,country
+C0001,Casey,Brown,casey.brown1@example.com,2024-08-03,Seattle,USA
+C0002,Jordan,Miller,jordan.miller2@example.com,2023-11-11,New York,USA
+C0003,Robin,Williams,robin.williams3@example.com,2024-12-16,Seattle,USA
+C0004,Drew,Rodriguez,drew.rodriguez4@example.com,2024-10-04,Austin,USA
+C0005,Chris,Miller,chris.miller5@example.com,2024-02-18,Boston,USA
+C0006,Avery,Johnson,avery.johnson6@example.com,2025-03-22,Chicago,USA
+C0007,Pat,Jones,pat.jones7@example.com,2024-03-25,Denver,USA
+C0008,Quinn,Wilson,quinn.wilson8@example.com,2023-07-27,Denver,USA
+C0009,Chris,Brown,chris.brown9@example.com,2024-10-03,Boston,USA
+C0010,Drew,Jones,drew.jones10@example.com,2025-06-06,San Francisco,USA
+C0011,Quinn,Rodriguez,quinn.rodriguez11@example.com,2025-09-28,Chicago,USA
+C0012,Morgan,Smith,morgan.smith12@example.com,2024-12-13,Austin,USA
+C0013,Robin,Rodriguez,robin.rodriguez13@example.com,2024-06-07,Austin,USA
+C0014,Drew,Miller,drew.miller14@example.com,2024-01-01,Austin,USA
+C0015,Jamie,Williams,jamie.williams15@example.com,2024-07-11,San Francisco,USA
+C0016,Morgan,Garcia,morgan.garcia16@example.com,2024-07-06,Chicago,USA
+C0017,Avery,Jones,avery.jones17@example.com,2023-06-24,Denver,USA
+C0018,Riley,Brown,riley.brown18@example.com,2024-05-09,Denver,USA
+C0019,Reese,Jones,reese.jones19@example.com,2023-09-04,Seattle,USA
+C0020,Drew,Rodriguez,drew.rodriguez20@example.com,2024-10-07,Denver,USA
+C0021,Robin,Davis,robin.davis21@example.com,2025-08-07,Boston,USA
+C0022,Avery,Jones,avery.jones22@example.com,2025-05-18,Denver,USA
+C0023,Casey,Williams,casey.williams23@example.com,2025-02-10,Chicago,USA
+C0024,Quinn,Brown,quinn.brown24@example.com,2024-05-09,San Francisco,USA
+C0025,Taylor,Wilson,taylor.wilson25@example.com,2023-06-21,Chicago,USA
+C0026,Sam,Garcia,sam.garcia26@example.com,2023-08-15,Chicago,USA
+C0027,Reese,Johnson,reese.johnson27@example.com,2024-03-20,Chicago,USA
+C0028,Jamie,Brown,jamie.brown28@example.com,2024-08-31,Seattle,USA
+C0029,Pat,Williams,pat.williams29@example.com,2025-10-09,Boston,USA
+C0030,Taylor,Wilson,taylor.wilson30@example.com,2025-07-24,Seattle,USA
+C0031,Morgan,Johnson,morgan.johnson31@example.com,2023-05-29,San Francisco,USA
+C0032,Quinn,Johnson,quinn.johnson32@example.com,2024-06-29,New York,USA
+C0033,Riley,Rodriguez,riley.rodriguez33@example.com,2024-06-30,New York,USA
+C0034,Chris,Smith,chris.smith34@example.com,2023-08-20,New York,USA
+C0035,Avery,Davis,avery.davis35@example.com,2023-12-04,Austin,USA
+C0036,Morgan,Johnson,morgan.johnson36@example.com,2024-10-14,San Francisco,USA
+C0037,Jordan,Garcia,jordan.garcia37@example.com,2025-05-10,Boston,USA
+C0038,Sam,Garcia,sam.garcia38@example.com,2024-10-30,Chicago,USA
+C0039,Avery,Wilson,avery.wilson39@example.com,2025-09-27,Austin,USA
+C0040,Robin,Jones,robin.jones40@example.com,2025-08-25,New York,USA
+C0041,Taylor,Garcia,taylor.garcia41@example.com,2025-01-24,Chicago,USA
+C0042,Alex,Williams,alex.williams42@example.com,2025-02-05,New York,USA
+C0043,Pat,Williams,pat.williams43@example.com,2024-10-05,Boston,USA
+C0044,Chris,Garcia,chris.garcia44@example.com,2025-09-20,Seattle,USA
+C0045,Quinn,Jones,quinn.jones45@example.com,2024-01-23,Seattle,USA
+C0046,Riley,Rodriguez,riley.rodriguez46@example.com,2023-11-09,New York,USA
+C0047,Drew,Davis,drew.davis47@example.com,2024-08-19,New York,USA
+C0048,Casey,Garcia,casey.garcia48@example.com,2023-10-30,Chicago,USA
+C0049,Alex,Miller,alex.miller49@example.com,2023-08-16,Austin,USA
+C0050,Sam,Smith,sam.smith50@example.com,2025-07-29,Chicago,USA
+C0051,Quinn,Rodriguez,quinn.rodriguez51@example.com,2024-05-04,New York,USA
+C0052,Chris,Rodriguez,chris.rodriguez52@example.com,2025-06-28,Austin,USA
+C0053,Avery,Williams,avery.williams53@example.com,2024-12-08,Chicago,USA
+C0054,Sam,Rodriguez,sam.rodriguez54@example.com,2025-02-03,Chicago,USA
+C0055,Reese,Rodriguez,reese.rodriguez55@example.com,2023-09-15,Chicago,USA
+C0056,Avery,Rodriguez,avery.rodriguez56@example.com,2023-09-17,Austin,USA
+C0057,Alex,Miller,alex.miller57@example.com,2025-04-09,New York,USA
+C0058,Pat,Williams,pat.williams58@example.com,2023-11-19,San Francisco,USA
+C0059,Sam,Smith,sam.smith59@example.com,2025-07-03,Austin,USA
+C0060,Morgan,Williams,morgan.williams60@example.com,2023-12-05,San Francisco,USA
+C0061,Jamie,Johnson,jamie.johnson61@example.com,2023-12-07,Chicago,USA
+C0062,Jordan,Johnson,jordan.johnson62@example.com,2025-05-03,Austin,USA
+C0063,Avery,Brown,avery.brown63@example.com,2025-10-02,Boston,USA
+C0064,Robin,Rodriguez,robin.rodriguez64@example.com,2025-04-20,Denver,USA
+C0065,Morgan,Rodriguez,morgan.rodriguez65@example.com,2023-11-13,Denver,USA
+C0066,Jamie,Brown,jamie.brown66@example.com,2023-08-01,Seattle,USA
+C0067,Casey,Brown,casey.brown67@example.com,2024-12-27,Chicago,USA
+C0068,Riley,Davis,riley.davis68@example.com,2023-10-02,Denver,USA
+C0069,Jamie,Jones,jamie.jones69@example.com,2023-12-02,Austin,USA
+C0070,Jordan,Davis,jordan.davis70@example.com,2024-03-07,Seattle,USA
+C0071,Chris,Jones,chris.jones71@example.com,2024-01-03,Boston,USA
+C0072,Alex,Jones,alex.jones72@example.com,2024-08-25,Austin,USA
+C0073,Taylor,Brown,taylor.brown73@example.com,2025-08-11,Denver,USA
+C0074,Drew,Johnson,drew.johnson74@example.com,2024-01-02,Chicago,USA
+C0075,Robin,Davis,robin.davis75@example.com,2025-08-23,Seattle,USA
+C0076,Taylor,Smith,taylor.smith76@example.com,2025-06-13,Denver,USA
+C0077,Avery,Jones,avery.jones77@example.com,2023-06-22,Seattle,USA
+C0078,Robin,Garcia,robin.garcia78@example.com,2025-07-05,Seattle,USA
+C0079,Riley,Wilson,riley.wilson79@example.com,2023-12-02,San Francisco,USA
+C0080,Taylor,Rodriguez,taylor.rodriguez80@example.com,2023-11-21,Chicago,USA
+C0081,Casey,Johnson,casey.johnson81@example.com,2023-12-21,New York,USA
+C0082,Morgan,Jones,morgan.jones82@example.com,2024-11-10,Austin,USA
+C0083,Morgan,Brown,morgan.brown83@example.com,2024-11-12,Chicago,USA
+C0084,Jamie,Smith,jamie.smith84@example.com,2023-12-04,New York,USA
+C0085,Riley,Jones,riley.jones85@example.com,2024-07-04,Austin,USA
+C0086,Jamie,Davis,jamie.davis86@example.com,2024-02-24,New York,USA
+C0087,Morgan,Garcia,morgan.garcia87@example.com,2025-03-24,Austin,USA
+C0088,Quinn,Rodriguez,quinn.rodriguez88@example.com,2024-03-26,New York,USA
+C0089,Alex,Miller,alex.miller89@example.com,2025-08-31,Seattle,USA
+C0090,Reese,Williams,reese.williams90@example.com,2024-12-22,New York,USA
+C0091,Drew,Davis,drew.davis91@example.com,2025-04-27,Austin,USA
+C0092,Alex,Garcia,alex.garcia92@example.com,2025-04-05,Seattle,USA
+C0093,Reese,Davis,reese.davis93@example.com,2025-03-03,Boston,USA
+C0094,Jordan,Smith,jordan.smith94@example.com,2024-02-21,New York,USA
+C0095,Riley,Rodriguez,riley.rodriguez95@example.com,2023-06-19,Chicago,USA
+C0096,Sam,Wilson,sam.wilson96@example.com,2024-03-10,Denver,USA
+C0097,Jamie,Davis,jamie.davis97@example.com,2024-11-15,San Francisco,USA
+C0098,Chris,Wilson,chris.wilson98@example.com,2025-10-30,Denver,USA
+C0099,Jordan,Jones,jordan.jones99@example.com,2025-04-28,Chicago,USA
+C0100,Chris,Johnson,chris.johnson100@example.com,2025-05-18,San Francisco,USA
